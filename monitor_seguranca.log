@@ -1,0 +1,16 @@
+[2026-03-16 15:30:45] --- INICIANDO MONITORAMENTO DE DISPONIBILIDADE ---
+[2026-03-16 15:30:45] INFO: Conexão com 8.8.8.8 está íntegra.
+[2026-03-16 15:30:45] INFO: Conexão com 1.1.1.1 está íntegra.
+[2026-03-16 15:30:46] INFO: Conexão com google.com está íntegra.
+[2026-03-16 15:30:46] --- MONITORAMENTO FINALIZADO ---
+[2026-03-16 16:02:30] --- INICIANDO MONITORAMENTO DE DISPONIBILIDADE ---
+[2026-03-16 16:02:30] INFO: Conexão com 8.8.8.8 está íntegra.
+[2026-03-16 16:02:30] INFO: Conexão com 1.1.1.1 está íntegra.
+[2026-03-16 16:02:30] INFO: Conexão com google.com está íntegra.
+[2026-03-16 16:02:30] --- MONITORAMENTO FINALIZADO ---
+[2026-03-16 16:04:15] --- INICIANDO MONITORAMENTO DE DISPONIBILIDADE ---
+[2026-03-16 16:04:25] ALERTA CRÍTICO: Falha de comunicação com 192.168.254.254!
+[2026-03-16 16:04:25] AÇÃO SUGERIDA: Verificar regras do UFW para o destino 192.168.254.254.
+[2026-03-16 16:04:25] INFO: Conexão com 1.1.1.1 está íntegra.
+[2026-03-16 16:04:25] INFO: Conexão com google.com está íntegra.
+[2026-03-16 16:04:25] --- MONITORAMENTO FINALIZADO ---
